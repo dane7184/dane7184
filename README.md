@@ -43,6 +43,13 @@ Hello there. My name is Dane Lim. I'm a developer who loves building backend sys
 # Operating System
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 
+# Live Projects
+| Project | Live Demo |
+|---|---|
+| Math Mentor | [mathmentor.dane7.digital](https://mathmentor.dane7.digital/) |
+| Dombon Knhom | [dombon-knhom.dane7.digital](https://dombon-knhom.dane7.digital/) |
+| School Management | [schoolmanagement.dane7.digital](https://www.schoolmanagement.dane7.digital/login) |
+
 # Featured Projects
 | Project | Description | Tech |
 |---|---|---|

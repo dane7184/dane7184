@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="54929542-a93f-4eab-84cb-5bfa4dc42407" name="Changes" comment="add mysql">
+    <list default="true" id="54929542-a93f-4eab-84cb-5bfa4dc42407" name="Changes" comment="add gif">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -54,6 +54,11 @@
     &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
 }</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\HRD Class\gitmd" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -70,6 +75,8 @@
       <updated>1794557244979</updated>
       <workItem from="1794557247093" duration="3529000" />
       <workItem from="1794586757992" duration="7000" />
+      <workItem from="1794627604035" duration="1566000" />
+      <workItem from="1794796131717" duration="176000" />
     </task>
     <task id="LOCAL-00001" summary="Read me">
       <option name="closed" value="true" />
@@ -95,7 +102,15 @@
       <option name="project" value="LOCAL" />
       <updated>1794560131193</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="add gif">
+      <option name="closed" value="true" />
+      <created>1794627785989</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1794627785989</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -104,6 +119,7 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Read me" />
     <MESSAGE value="add mysql" />
-    <option name="LAST_COMMIT_MESSAGE" value="add mysql" />
+    <MESSAGE value="add gif" />
+    <option name="LAST_COMMIT_MESSAGE" value="add gif" />
   </component>
 </project>
