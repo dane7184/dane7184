@@ -6,6 +6,7 @@
   <component name="ChangeListManager">
     <list default="true" id="54929542-a93f-4eab-84cb-5bfa4dc42407" name="Changes" comment="add gif">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -77,6 +78,8 @@
       <workItem from="1794586757992" duration="7000" />
       <workItem from="1794627604035" duration="1566000" />
       <workItem from="1794796131717" duration="176000" />
+      <workItem from="1796134664809" duration="1435000" />
+      <workItem from="1796871586857" duration="662000" />
     </task>
     <task id="LOCAL-00001" summary="Read me">
       <option name="closed" value="true" />
